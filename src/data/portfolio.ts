@@ -9,6 +9,8 @@ export interface ProjectItem {
   title: string;
   eyebrow: string;
   description: string;
+  image: string;
+  imageLabel: string;
   tech: string[];
   featured?: boolean;
   accent: 'teal' | 'purple' | 'coral';
@@ -111,6 +113,8 @@ export const portfolioData = {
         title: 'AGC Support Assistant Bot & Console',
         description:
           'An AI-powered ISP customer support platform and multi-group Telegram bot integrating OpenAI and Gemini APIs for Bengali, Banglish, and English text and voice message support, complete with a FastAPI/PostgreSQL backend, admin overview dashboard, and automated follow-up workflows.',
+        image: '/projects/agc-support-console.png',
+        imageLabel: 'agc-support-frontend.onrender.com/overview',
         tech: ['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'OpenAI', 'Docker'],
         featured: true,
         accent: 'teal',
@@ -133,11 +137,35 @@ export const portfolioData = {
         ],
       },
       {
+        id: 'agc-sms-verify',
+        eyebrow: 'Verification & Automation Portal',
+        title: 'AGC Tech SMS & Ticket Verify',
+        description:
+          'A full-stack ISP technician SMS and ticket verification portal featuring automated reply-keyword polling, bilingual (Bangla & English) verification workflows, clickable analytics dashboard cards, role-based user management, and production security hardening deployed with Docker, Nginx, and SSL.',
+        image: '/projects/agc-sms-verify.png',
+        imageLabel: 'tokenupdate.agctechsolutions.com',
+        tech: ['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'Docker', 'Nginx'],
+        accent: 'teal',
+        highlights: [
+          'Automated SMS reply-keyword polling & ticket verification',
+          'Bilingual workflows, RBAC & Nginx/SSL hardening',
+        ],
+        links: [
+          {
+            label: 'Live Demo',
+            url: 'https://tokenupdate.agctechsolutions.com/',
+            variant: 'primary',
+          },
+        ],
+      },
+      {
         id: 'circle-ai-support',
         eyebrow: 'Real-Time AI Chat Platform',
         title: 'Circle AI Customer Support Platform',
         description:
           'An Intercom-inspired AI-first customer support platform featuring a bilingual (Bangla & English) messenger widget, support dashboard, WebSocket real-time chat, and Gemini API integration built with FastAPI, PostgreSQL, and React.',
+        image: '/projects/circle-ai-support.png',
+        imageLabel: 'circle-ai-frontend.onrender.com',
         tech: ['React', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Gemini API', 'Tailwind CSS'],
         accent: 'purple',
         highlights: [
@@ -151,7 +179,7 @@ export const portfolioData = {
             variant: 'primary',
           },
           {
-            label: 'Source Code',
+            label: 'GitHub',
             url: 'https://github.com/saiful25301/circle-AI-support',
             variant: 'secondary',
           },
@@ -163,6 +191,8 @@ export const portfolioData = {
         title: 'NetCare — ISP Support & Complaint System',
         description:
           'A full-stack ISP Customer Support & Complaint Management System with real-time admin analytics dashboard, ticket tracking, SQLAlchemy ORM, Pydantic schemas, and Docker containerization.',
+        image: '/projects/netcare-isp-support.png',
+        imageLabel: 'netcare-isp-support-1.onrender.com',
         tech: ['Python', 'FastAPI', 'SQLAlchemy', 'Analytics', 'Docker'],
         accent: 'coral',
         highlights: [
@@ -173,26 +203,6 @@ export const portfolioData = {
           {
             label: 'Live Demo',
             url: 'https://netcare-isp-support-1.onrender.com/#/admin/analytics',
-            variant: 'primary',
-          },
-        ],
-      },
-      {
-        id: 'agc-sms-verify',
-        eyebrow: 'Verification & Automation Portal',
-        title: 'AGC Tech SMS & Ticket Verify',
-        description:
-          'A full-stack ISP technician SMS and ticket verification portal featuring automated reply-keyword polling, bilingual (Bangla & English) verification workflows, clickable analytics dashboard cards, role-based user management, and production security hardening deployed with Docker, Nginx, and SSL.',
-        tech: ['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'Docker', 'Nginx'],
-        accent: 'teal',
-        highlights: [
-          'Automated SMS reply-keyword polling & ticket verification',
-          'Bilingual workflows, RBAC & Nginx/SSL hardening',
-        ],
-        links: [
-          {
-            label: 'Live Demo',
-            url: 'https://tokenupdate.agctechsolutions.com/',
             variant: 'primary',
           },
         ],
